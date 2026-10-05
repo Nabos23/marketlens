@@ -27,7 +27,6 @@ ENV/
 env/
 
 # Environment Variables
-.env
 !.env.example
 
 # Playwright & Tooling
@@ -38,7 +37,6 @@ blob-report/
 playwright/.cache/
 
 # IDEs & Editors
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -48,3 +46,8 @@ playwright/.cache/
 # OS junk
 .DS_Store
 Thumbs.db
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
